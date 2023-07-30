@@ -1,5 +1,3 @@
-**Requirements:**
-
 1. A device to run the script on. **EITHER** of the following:
     * Chromebook/box with Crostini enabled (aka "Linux" in settings). Read
       the [Crostini instructions](crostini-instructions) if you plan to use Crostini.
