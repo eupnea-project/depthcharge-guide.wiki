@@ -1,12 +1,12 @@
 As mentioned in [prerequisites](prerequisites), you will need a boot medium. **EITHER** of the following will work:
-
 * SD-card.
 * USB-drive.
 * Any other kind of storage medium that your Chromebook/box is be able to read.
 
 <br></br>
 
-Once you have your storage medium, follow the steps below. **Replace `insert_device` with your storage name.**
+**Once you have your storage medium, follow the steps below.**
+> Note: Replace `insert_device` with your storage name.**
 
 1. Make sure there are no important files on it as wiping will delete everything.
 2. Wipe the drive, either via GUI or with `wipefs -af /dev/insert_device`. Be careful not to accidentally wipe the wrong
