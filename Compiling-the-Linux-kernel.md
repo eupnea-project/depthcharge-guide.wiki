@@ -7,7 +7,7 @@ As of the moment of writing (28 July 2023), there are two kernel types that can 
 There is no definitive way to predict which kernel will work best for each device in the future. Therefore, it is
 recommended to test both kernels to determine which one performs better on your specific device.
 
-**Follow these steps with the desired kernel:**
+### Follow these steps with the desired kernel
 
 1. Download the kernel source code
 2. Install all tools and dependencies needed to compile the kernel.
