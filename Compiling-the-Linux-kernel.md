@@ -1,3 +1,4 @@
+### Kernel types
 As of the moment of writing (28 July 2023), there are two kernel types that can be used:
 
 1. Mainline kernel: Latest stock Linux kernel directly from [kernel.org](https://kernel.org).
