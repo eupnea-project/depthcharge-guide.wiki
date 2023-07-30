@@ -35,7 +35,7 @@ recommended to test both kernels to determine which one performs better on your 
 10. Sign the kernel
     with: `futility vbutil_kernel --arch x86_64 --keyblock /usr/share/vboot/devkeys/kernel.keyblock --signprivate /usr/share/vboot/devkeys/kernel_data_key.vbprivk --config cmdline.txt --vmlinuz ./arch/x86/boot/bzImage --pack ./bzImage.signed`
 
-Once you've finished compiling the kernel, you'll need to install it to the boot medium:
+### Once you've finished compiling the kernel, install it to the boot medium:
 
 1. You will need to determine the partition name to flash the kernel. It will be either `/dev/insert_devicep1`
    or `/dev/insert_device1` (notice the missing 'p' in the second example). Once you have it, flash the kernel
