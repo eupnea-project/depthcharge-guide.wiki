@@ -24,5 +24,5 @@ vmc stop termina; vmc start termina | exit; vmc container termina penguin --priv
 2. Mount the image as loop device: `losetup -f --show depthcharge.img`. Make a note of what this command returns. Use it
    whenever the guide prompts you for a boot medium/device path/partition.
 3. When the guide prompts you to boot from the usb (i.e. step 1
-   in [Booting the distro in Preparing-the-chromebook/box](Preparing-the-chromebook|box#booting-the-distro)) flash the
+   in ["Booting the distro" in "Preparing the chromebook/box"](Preparing-the-chromebook|box#booting-the-distro)) flash the
    image to a real storage medium using dd/etcher/Chromebook Recovery Utility extension.
