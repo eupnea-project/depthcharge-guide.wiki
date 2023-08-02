@@ -9,7 +9,7 @@ entirely feasible to follow this guide without any prior knowledge, especially i
 utilize artificial intelligence.
 
 > **Note:** The issues tab is exclusively for enhancing this guide. If you need help with following the guide, feel
-> free to ask in the discord server.
+> free to ask in the [discord server](https://discord.gg/XwRHSUbSmu).
 
 > For more information regarding the Eupnea Project, read [here](insert_link_here).
 
