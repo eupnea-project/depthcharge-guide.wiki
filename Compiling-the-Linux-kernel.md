@@ -33,7 +33,7 @@ recommended to test both kernels to determine which one performs better on your 
    9.4. Optional: add `security=apparmor` or `security=selinux` at the end **IF** your distro requires that. If you do
    not, your distro might not behave correctly and might even refuse to let you log in.
 10. Sign the kernel
-    with: `futility vbutil_kernel --arch x86_64 --keyblock /usr/share/vboot/devkeys/kernel.keyblock --signprivate /usr/share/vboot/devkeys/kernel_data_key.vbprivk --config cmdline.txt --vmlinuz ./arch/x86/boot/bzImage --pack ./bzImage.signed`
+    with: `futility vbutil_kernel --arch x86_64 --version 1 --keyblock /usr/share/vboot/devkeys/kernel.keyblock --signprivate /usr/share/vboot/devkeys/kernel_data_key.vbprivk --bootloader cmdline.txt --config cmdline.txt --vmlinuz ./arch/x86/boot/bzImage --pack ./bzImage.signed`
 
 ### Once you've finished compiling the kernel, install it to the boot medium:
 
