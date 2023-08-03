@@ -9,5 +9,6 @@
       research.
 2. An x86_64 Chromebook/box with developer mode enabled.
 3. A USB drive or SD-card.
+4. Any tools used further in this guide. The easiest way to install those is by searching your package manager for the package that contains the binary.
 
 <h3 align="right"><a href="Preparing the boot medium">CONTINUE TO PREPARING THE BOOT MEDIUM</a></h3>
