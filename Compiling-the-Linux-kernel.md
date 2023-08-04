@@ -1,4 +1,5 @@
 ### Kernel types
+
 As of the moment of writing (28 July 2023), there are two kernel types that can be used:
 
 1. Mainline kernel: Latest stock Linux kernel directly from [kernel.org](https://kernel.org).
@@ -13,11 +14,15 @@ recommended to test both kernels to determine which one performs better on your 
 1. Download the kernel source code
 2. Install all tools and dependencies needed to compile the kernel.
 3. Generate the default config with `make defconfig`
-4. Edit the default config with `make menuconfig`:  
-   4.1. Enable any Chromebook/box or Google related options you find.  
-   4.2. Determine your Chromebook/box's soundcard and enable any options related to it.  
-   4.3. Enable all modules that are needed for the storage format which you used when formatting the boot medium
-   in [preparing the boot medium](Preparing-the-boot-medium).
+4. Edit the default config with `make menuconfig`:
+   > NOTE: Any modules that are not included as `Y` will not be available until the storage is mounted (which happens
+   pretty late in the boot process)
+
+   4.1. Set any Chromebook/box or Google related options to `Y`.  
+   4.2. Determine your Chromebook/box's soundcard and enable those options (these can be set to `M`).  
+   4.3. Set all modules to `Y` that are needed for the storage format which you used when formatting the boot medium
+   in [preparing the boot medium](Preparing-the-boot-medium).  
+   4.4. Set any modules related to your chromebooks gpu (amd/intel/nvidia) to `Y`.
 5. Compile the kernel with `make -j"$(nproc)"`. This step might take a **very** long time, especially on slower devices.
 6. Compile the kernel modules
    with `mkdir kernel-modules && make -j"$(nproc)" modules_install INSTALL_MOD_PATH=mod INSTALL_MOD_STRIP=1`
@@ -30,8 +35,9 @@ recommended to test both kernels to determine which one performs better on your 
    9.2. Create a new file called `cmdline.txt`.  
    9.3. Paste the following into that file: `loglevel=15 root=PARTUUID=insert_partuuid i915.modeset=1 rootwait rw`.
    Replace `insert_partuuid` with the output you got in step 9.1.  
-   9.4. Optional: add `security=apparmor` or `security=selinux` at the end **IF** your distro requires that. If you do
-   not, your distro might not behave correctly and might even refuse to let you log in.
+   9.4. Add `security=apparmor` or `security=selinux` at the end **IF** your distro requires that. If you do
+   not, your distro might not behave correctly and might even refuse to let you log in.  
+   9.5. Add `iommu=pt` if you have an amd gpu.
 10. Sign the kernel
     with: `futility vbutil_kernel --arch x86_64 --version 1 --keyblock /usr/share/vboot/devkeys/kernel.keyblock --signprivate /usr/share/vboot/devkeys/kernel_data_key.vbprivk --bootloader cmdline.txt --config cmdline.txt --vmlinuz ./arch/x86/boot/bzImage --pack ./bzImage.signed`
 
