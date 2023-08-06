@@ -15,3 +15,4 @@
    the keys, as not all keyactions translate 1:1 from ChromeOS into Linux.
 5. **IF** you created an image instead of directly mounting the usb, expand the last partition to fill the whole drive
    and do not forget to expand the filesystem inside that partition.
+6. If you want to install to the internal drive, use `dd` to flash the entire usb to internal with: `dd if=/dev/your_entire_usb of=/dev/your_entire_internal_drive` Replace `your_entire_usb` and `your_entire_internal_drive` with the appropriate device names. Do **NOT** just flash partitions, flash the entire drive, e.g. do **NOT DO THIS:** `dd if=/dev/sda1 of=/dev/mmcbl0p1`, DO this: `dd if=/dev/sda of=/dev/mmcbl0`
