@@ -1,6 +1,6 @@
 ### Getting a distro rootfs
 
-> Note: Rootfs refers to the root file system, i.e., all files needed for the distro to boot into at least a tty
+> Note: Rootfs refers to the root file system, i.e. all files needed for the distro to boot into at least a tty
 > environment.
 
 Before proceeding, you need to acquire a distro rootfs. Please keep the following caveats in mind:
