@@ -8,7 +8,7 @@ Before proceeding, you need to acquire a distro rootfs. Please keep the followin
 1. Some distros provide clean rootfs tars. However, cloud/server/container rootfs versions might require additional
    cleaning.
 2. If you cannot find a rootfs, try to bootstrap the distro locally.
-3. If you cannot find a rootfs or manually bootstrap the distro, extract the rootfs from the live image squashfs. Be
+3. If you cannot find a rootfs or manually bootstrap the distro, extract the rootfs from the squashfs file inside the live image (.iso file). Be
    aware that some live images may not have a rootfs squashfs at all.
 
 ### Extracting the rootfs onto the drive
