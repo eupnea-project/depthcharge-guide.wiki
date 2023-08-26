@@ -29,11 +29,11 @@ boot  etc  lib   mnt    proc  run   srv   tmp  var
 
 3. Chroot into the partition with `sudo chroot /mnt/usb_drive/` replace `/mnt/usb_drive` with whatever directory you
    mounted the partition under.
-4. Create a new user with the following commands:
+4. Create a new user with the following commands:  
    4.1. Create user: `useradd --create-home --shell /bin/bash insert_username` Replace insert_username with the desired
-   username.
+   username.  
    4.2. Set password: `passwd insert_username`  
-   4.3. Add root permissions: `usermod -aG doas insert_username`. You might need to replace `sudo` with `wheel`
-   or `doas`, depending on your distro.
+   4.3. Add root permissions: `usermod -aG doas insert_username`. You might need to replace `sudo` with `wheel`  
+   or `doas`, depending on your distro.  
 
 <h3 align="right"><a href="Compiling-the-Linux-kernel">CONTINUE TO COMPILING THE LINUX KERNEL</a></h3>
