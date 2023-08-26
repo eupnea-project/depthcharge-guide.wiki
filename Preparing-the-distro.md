@@ -3,7 +3,7 @@
 > Note: Rootfs refers to the root file system, i.e., all files needed for the distro to boot into at least a tty
 > environment.
 
-Before proceeding, you need to acquire a distro rootfs. Please keep in mind the following caveats:
+Before proceeding, you need to acquire a distro rootfs. Please keep the following caveats in mind:
 
 1. Some distros provide clean rootfs tars. However, cloud/server/container rootfs versions might require additional
    cleaning.
