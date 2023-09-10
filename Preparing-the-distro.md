@@ -35,7 +35,7 @@ boot  etc  lib   mnt    proc  run   srv   tmp  var
    4.1. Create user: `useradd --create-home --shell /bin/bash insert_username` Replace insert_username with the desired
    username.  
    4.2. Set password: `passwd insert_username`  
-   4.3. Add root permissions: `usermod -aG doas insert_username`. You might need to replace `sudo` with `wheel`  
+   4.3. Add root permissions: `usermod -aG sudo insert_username`. You might need to replace `sudo` with `wheel`  
    or `doas`, depending on your distro.  
 
 <h3 align="right"><a href="Compiling-the-Linux-kernel">CONTINUE TO COMPILING THE LINUX KERNEL</a></h3>
