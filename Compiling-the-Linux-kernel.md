@@ -25,7 +25,7 @@ recommended to test both kernels to determine which one performs better on your 
    4.4. Set any modules related to your chromebooks gpu (amd/intel/nvidia) to `Y`.
 5. Compile the kernel with `make -j"$(nproc)"`. This step might take a **very** long time, especially on slower devices.
 6. Compile the kernel modules
-   with `mkdir kernel-modules && make -j"$(nproc)" modules_install INSTALL_MOD_PATH=mod INSTALL_MOD_STRIP=1`
+   with `mkdir kernel-modules && make -j"$(nproc)" modules_install INSTALL_MOD_PATH=kernel-modules INSTALL_MOD_STRIP=1`
 7. Optional: Compile the kernel headers
 8. Optional: Create an initramfs and compile it into the kernel. External initramfs' are not supported by depthcharge.
 9. Create the kernel cmdline:  
